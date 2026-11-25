@@ -1,0 +1,12 @@
+{
+  "aws_security_group.web.__resource__": "aws_security_group",
+  "aws_security_group.web.allow_http": true,
+  "aws_security_group.web.allow_ssh": false,
+  "aws_subnet.app.__resource__": "aws_subnet",
+  "aws_subnet.app.map_public_ip": false,
+  "aws_subnet.app.tag_tier": "app",
+  "aws_vpc.main.__resource__": "aws_vpc",
+  "aws_vpc.main.enable_dns_hostnames": true,
+  "aws_vpc.main.tag_env": "dev",
+  "~end": true
+}

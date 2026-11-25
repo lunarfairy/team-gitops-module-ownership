@@ -1,0 +1,24 @@
+{
+  "students": [
+    {
+      "login": "student-compute",
+      "name": "Student Compute",
+      "module": "compute"
+    },
+    {
+      "login": "student-data",
+      "name": "Student Data",
+      "module": "data"
+    },
+    {
+      "login": "student-identity",
+      "name": "Student Identity",
+      "module": "identity"
+    },
+    {
+      "login": "student-network",
+      "name": "Student Network",
+      "module": "network"
+    }
+  ]
+}

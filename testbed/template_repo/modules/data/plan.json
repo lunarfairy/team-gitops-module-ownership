@@ -1,0 +1,10 @@
+{
+  "aws_dynamodb_table.orders.__resource__": "aws_dynamodb_table",
+  "aws_dynamodb_table.orders.deletion_protection": false,
+  "aws_dynamodb_table.orders.pitr": false,
+  "aws_s3_bucket.assets.__resource__": "aws_s3_bucket",
+  "aws_s3_bucket.assets.block_public": true,
+  "aws_s3_bucket.assets.sse": "AES256",
+  "aws_s3_bucket.assets.versioning": "Suspended",
+  "~end": true
+}

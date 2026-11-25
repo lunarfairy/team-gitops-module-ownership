@@ -1,0 +1,490 @@
+[
+ {
+  "sid": 0,
+  "scenario": "baseline",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 84,
+  "n_equal": 84,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 228,
+  "blame_mismatch": 0,
+  "seconds": 177.2
+ },
+ {
+  "sid": 0,
+  "scenario": "baseline",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 84
+ },
+ {
+  "sid": 0,
+  "scenario": "squash",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 93,
+  "n_equal": 93,
+  "kinds": [
+   "initial",
+   "pr",
+   "squash"
+  ],
+  "blame_lines": 198,
+  "blame_mismatch": 0,
+  "seconds": 109.5
+ },
+ {
+  "sid": 0,
+  "scenario": "squash",
+  "regime": "strict",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 93,
+  "n_equal": 93,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 204,
+  "blame_mismatch": 0,
+  "seconds": 134.1
+ },
+ {
+  "sid": 0,
+  "scenario": "spoof",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 84,
+  "n_equal": 84,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 220,
+  "blame_mismatch": 0,
+  "seconds": 113.0
+ },
+ {
+  "sid": 0,
+  "scenario": "spoof",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 84
+ },
+ {
+  "sid": 0,
+  "scenario": "ghost",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 97,
+  "n_equal": 97,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 239,
+  "blame_mismatch": 0,
+  "seconds": 110.3
+ },
+ {
+  "sid": 0,
+  "scenario": "ghost",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 97
+ },
+ {
+  "sid": 0,
+  "scenario": "coauthor",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 85,
+  "n_equal": 85,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 215,
+  "blame_mismatch": 0,
+  "seconds": 134.0
+ },
+ {
+  "sid": 0,
+  "scenario": "coauthor",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 85
+ },
+ {
+  "sid": 0,
+  "scenario": "hotfix",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 67,
+  "n_equal": 67,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 199,
+  "blame_mismatch": 0,
+  "seconds": 102.1
+ },
+ {
+  "sid": 0,
+  "scenario": "hotfix",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 67
+ },
+ {
+  "sid": 0,
+  "scenario": "rebase",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 133,
+  "n_equal": 133,
+  "kinds": [
+   "initial",
+   "pr",
+   "rebase",
+   "rewritten"
+  ],
+  "blame_lines": 222,
+  "blame_mismatch": 0,
+  "seconds": 156.4
+ },
+ {
+  "sid": 0,
+  "scenario": "rebase",
+  "regime": "strict",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 84,
+  "n_equal": 84,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 217,
+  "blame_mismatch": 0,
+  "seconds": 105.9
+ },
+ {
+  "sid": 0,
+  "scenario": "freerider",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 88,
+  "n_equal": 88,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 190,
+  "blame_mismatch": 0,
+  "seconds": 100.7
+ },
+ {
+  "sid": 0,
+  "scenario": "freerider",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 88
+ },
+ {
+  "sid": 0,
+  "scenario": "rubberstamp",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 74,
+  "n_equal": 74,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 171,
+  "blame_mismatch": 0,
+  "seconds": 75.2
+ },
+ {
+  "sid": 0,
+  "scenario": "rubberstamp",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 74
+ },
+ {
+  "sid": 1,
+  "scenario": "baseline",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 82,
+  "n_equal": 82,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 216,
+  "blame_mismatch": 0,
+  "seconds": 109.5
+ },
+ {
+  "sid": 1,
+  "scenario": "baseline",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 82
+ },
+ {
+  "sid": 1,
+  "scenario": "squash",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 115,
+  "n_equal": 115,
+  "kinds": [
+   "initial",
+   "pr",
+   "squash"
+  ],
+  "blame_lines": 241,
+  "blame_mismatch": 0,
+  "seconds": 141.1
+ },
+ {
+  "sid": 1,
+  "scenario": "squash",
+  "regime": "strict",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 115,
+  "n_equal": 115,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 240,
+  "blame_mismatch": 0,
+  "seconds": 128.2
+ },
+ {
+  "sid": 1,
+  "scenario": "spoof",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 72,
+  "n_equal": 72,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 188,
+  "blame_mismatch": 0,
+  "seconds": 71.6
+ },
+ {
+  "sid": 1,
+  "scenario": "spoof",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 72
+ },
+ {
+  "sid": 1,
+  "scenario": "ghost",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 76,
+  "n_equal": 76,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 231,
+  "blame_mismatch": 0,
+  "seconds": 64.9
+ },
+ {
+  "sid": 1,
+  "scenario": "ghost",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 76
+ },
+ {
+  "sid": 1,
+  "scenario": "coauthor",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 82,
+  "n_equal": 82,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 172,
+  "blame_mismatch": 0,
+  "seconds": 64.8
+ },
+ {
+  "sid": 1,
+  "scenario": "coauthor",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 82
+ },
+ {
+  "sid": 1,
+  "scenario": "hotfix",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 86,
+  "n_equal": 86,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 255,
+  "blame_mismatch": 0,
+  "seconds": 57.2
+ },
+ {
+  "sid": 1,
+  "scenario": "hotfix",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 86
+ },
+ {
+  "sid": 1,
+  "scenario": "rebase",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 124,
+  "n_equal": 124,
+  "kinds": [
+   "initial",
+   "pr",
+   "rebase",
+   "rewritten"
+  ],
+  "blame_lines": 252,
+  "blame_mismatch": 0,
+  "seconds": 80.2
+ },
+ {
+  "sid": 1,
+  "scenario": "rebase",
+  "regime": "strict",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 82,
+  "n_equal": 82,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 252,
+  "blame_mismatch": 0,
+  "seconds": 56.6
+ },
+ {
+  "sid": 1,
+  "scenario": "freerider",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 87,
+  "n_equal": 87,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 216,
+  "blame_mismatch": 0,
+  "seconds": 57.7
+ },
+ {
+  "sid": 1,
+  "scenario": "freerider",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 87
+ },
+ {
+  "sid": 1,
+  "scenario": "rubberstamp",
+  "regime": "permissive",
+  "check": "porcelain_sha_equality",
+  "ok": true,
+  "n_nodes": 82,
+  "n_equal": 82,
+  "kinds": [
+   "initial",
+   "merge",
+   "pr"
+  ],
+  "blame_lines": 221,
+  "blame_mismatch": 0,
+  "seconds": 54.5
+ },
+ {
+  "sid": 1,
+  "scenario": "rubberstamp",
+  "regime": "strict",
+  "check": "strict_equals_permissive",
+  "ok": true,
+  "n_nodes": 82
+ }
+]

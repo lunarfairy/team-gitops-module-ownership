@@ -1,0 +1,705 @@
+{
+ "definition": "student-authored non-merge commits = commit objects created by students on PR branches (kind 'pr'); excludes the staff template commit, GitHub merge/squash commits, rebase-and-merge replays and force-push rewrites",
+ "v1_all_1800": {
+  "n_semesters": 1800,
+  "mean": 54.09,
+  "sd": 6.348128277629436,
+  "min": 36,
+  "max": 82,
+  "per_student_by_git_author": {
+   "mean": 13.5225,
+   "sd": 4.136951866524064,
+   "q05": 7.0,
+   "q25": 11.0,
+   "q50": 14.0,
+   "q75": 16.0,
+   "q95": 20.0,
+   "share_zero": 0.012361111111111111
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.5225,
+   "sd": 4.132651721525032,
+   "q05": 7.0,
+   "q25": 11.0,
+   "q50": 14.0,
+   "q75": 16.0,
+   "q95": 20.0,
+   "share_zero": 0.012222222222222223
+  }
+ },
+ "v1_baseline": {
+  "n_semesters": 200,
+  "mean": 52.8,
+  "sd": 5.560991199019999,
+  "min": 40,
+  "max": 66,
+  "per_student_by_git_author": {
+   "mean": 13.2,
+   "sd": 2.7517203630084297,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.2,
+   "sd": 2.7517203630084297,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v1_squash": {
+  "n_semesters": 200,
+  "mean": 60.435,
+  "sd": 6.7938617728759185,
+  "min": 46,
+  "max": 82,
+  "per_student_by_git_author": {
+   "mean": 15.10875,
+   "sd": 3.146314917399292,
+   "q05": 10.0,
+   "q25": 13.0,
+   "q50": 15.0,
+   "q75": 17.0,
+   "q95": 20.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 15.10875,
+   "sd": 3.146314917399292,
+   "q05": 10.0,
+   "q25": 13.0,
+   "q50": 15.0,
+   "q75": 17.0,
+   "q95": 20.0,
+   "share_zero": 0.0
+  }
+ },
+ "v1_spoof": {
+  "n_semesters": 200,
+  "mean": 53.355,
+  "sd": 5.364031990581329,
+  "min": 41,
+  "max": 70,
+  "per_student_by_git_author": {
+   "mean": 13.33875,
+   "sd": 5.506077964912468,
+   "q05": 5.0,
+   "q25": 9.0,
+   "q50": 13.0,
+   "q75": 17.0,
+   "q95": 23.0,
+   "share_zero": 0.00125
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.33875,
+   "sd": 2.7831962137001667,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v1_ghost": {
+  "n_semesters": 200,
+  "mean": 53.175,
+  "sd": 5.833052158813359,
+  "min": 37,
+  "max": 66,
+  "per_student_by_git_author": {
+   "mean": 13.29375,
+   "sd": 2.843865397746635,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.29375,
+   "sd": 5.507983595801146,
+   "q05": 5.0,
+   "q25": 10.0,
+   "q50": 13.0,
+   "q75": 17.0,
+   "q95": 23.0,
+   "share_zero": 0.0
+  }
+ },
+ "v1_coauthor": {
+  "n_semesters": 200,
+  "mean": 52.775,
+  "sd": 5.592922214234019,
+  "min": 37,
+  "max": 72,
+  "per_student_by_git_author": {
+   "mean": 13.19375,
+   "sd": 2.7157743325397274,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 17.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.19375,
+   "sd": 2.7157743325397274,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 17.0,
+   "share_zero": 0.0
+  }
+ },
+ "v1_hotfix": {
+  "n_semesters": 200,
+  "mean": 56.005,
+  "sd": 6.052946871495382,
+  "min": 40,
+  "max": 73,
+  "per_student_by_git_author": {
+   "mean": 14.00125,
+   "sd": 2.9422898862481923,
+   "q05": 9.0,
+   "q25": 12.0,
+   "q50": 14.0,
+   "q75": 16.0,
+   "q95": 19.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 14.00125,
+   "sd": 2.9422898862481923,
+   "q05": 9.0,
+   "q25": 12.0,
+   "q50": 14.0,
+   "q75": 16.0,
+   "q95": 19.0,
+   "share_zero": 0.0
+  }
+ },
+ "v1_rebase": {
+  "n_semesters": 200,
+  "mean": 52.815,
+  "sd": 5.529343832325893,
+  "min": 40,
+  "max": 69,
+  "per_student_by_git_author": {
+   "mean": 13.20375,
+   "sd": 2.7366215136800376,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.20375,
+   "sd": 2.7366215136800376,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v1_freerider": {
+  "n_semesters": 200,
+  "mean": 52.755,
+  "sd": 6.159110994389209,
+  "min": 36,
+  "max": 69,
+  "per_student_by_git_author": {
+   "mean": 13.18875,
+   "sd": 7.959731156742012,
+   "q05": 0.0,
+   "q25": 7.25,
+   "q50": 16.0,
+   "q75": 19.0,
+   "q95": 23.0,
+   "share_zero": 0.11
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.18875,
+   "sd": 7.959731156742012,
+   "q05": 0.0,
+   "q25": 7.25,
+   "q50": 16.0,
+   "q75": 19.0,
+   "q95": 23.0,
+   "share_zero": 0.11
+  }
+ },
+ "v1_rubberstamp": {
+  "n_semesters": 200,
+  "mean": 52.695,
+  "sd": 5.803479722065212,
+  "min": 37,
+  "max": 71,
+  "per_student_by_git_author": {
+   "mean": 13.17375,
+   "sd": 2.839654994556581,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.17375,
+   "sd": 2.839654994556581,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_combo_mix": {
+  "n_semesters": 200,
+  "mean": 62.975,
+  "sd": 6.5772850319839264,
+  "min": 42,
+  "max": 77,
+  "per_student_by_git_author": {
+   "mean": 15.74375,
+   "sd": 6.445542429385696,
+   "q05": 6.0,
+   "q25": 11.0,
+   "q50": 16.0,
+   "q75": 20.0,
+   "q95": 27.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 15.74375,
+   "sd": 5.755170581575214,
+   "q05": 7.0,
+   "q25": 12.0,
+   "q50": 15.0,
+   "q75": 19.0,
+   "q95": 26.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_combo_fr_ghostg1_squash": {
+  "n_semesters": 200,
+  "mean": 60.505,
+  "sd": 5.837840087260194,
+  "min": 47,
+  "max": 74,
+  "per_student_by_git_author": {
+   "mean": 15.12625,
+   "sd": 3.1603473989583217,
+   "q05": 10.0,
+   "q25": 13.0,
+   "q50": 15.0,
+   "q75": 17.0,
+   "q95": 20.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 15.12625,
+   "sd": 3.1603473989583217,
+   "q05": 10.0,
+   "q25": 13.0,
+   "q50": 15.0,
+   "q75": 17.0,
+   "q95": 20.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_pairpush": {
+  "n_semesters": 100,
+  "mean": 53.35,
+  "sd": 5.67356977038213,
+  "min": 42,
+  "max": 65,
+  "per_student_by_git_author": {
+   "mean": 13.3375,
+   "sd": 3.281083284343296,
+   "q05": 8.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 19.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.3375,
+   "sd": 2.8695259535322184,
+   "q05": 8.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_ghost_g1share25": {
+  "n_semesters": 100,
+  "mean": 52.95,
+  "sd": 6.257722501764592,
+  "min": 37,
+  "max": 66,
+  "per_student_by_git_author": {
+   "mean": 13.2375,
+   "sd": 2.7974377374191626,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.2375,
+   "sd": 7.192734690701935,
+   "q05": 2.0,
+   "q25": 8.75,
+   "q50": 13.0,
+   "q75": 18.0,
+   "q95": 26.0,
+   "share_zero": 0.0075
+  }
+ },
+ "v2_ghost_g1share75": {
+  "n_semesters": 100,
+  "mean": 52.95,
+  "sd": 6.257722501764592,
+  "min": 37,
+  "max": 66,
+  "per_student_by_git_author": {
+   "mean": 13.2375,
+   "sd": 2.7974377374191626,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.2375,
+   "sd": 3.802926422300803,
+   "q05": 7.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 16.0,
+   "q95": 20.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_baseline_mix95": {
+  "n_semesters": 100,
+  "mean": 52.7,
+  "sd": 5.89384201835897,
+  "min": 37,
+  "max": 66,
+  "per_student_by_git_author": {
+   "mean": 13.175,
+   "sd": 2.6986258454320944,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.175,
+   "sd": 2.6986258454320944,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_baseline_mix70": {
+  "n_semesters": 100,
+  "mean": 52.64,
+  "sd": 5.9399690506965035,
+  "min": 40,
+  "max": 67,
+  "per_student_by_git_author": {
+   "mean": 13.16,
+   "sd": 2.6827958334001627,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.16,
+   "sd": 2.6827958334001627,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_baseline_mix55": {
+  "n_semesters": 100,
+  "mean": 52.71,
+  "sd": 5.787996984355564,
+  "min": 39,
+  "max": 67,
+  "per_student_by_git_author": {
+   "mean": 13.1775,
+   "sd": 2.817950649791734,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.1775,
+   "sd": 2.817950649791734,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_baseline_mixcal": {
+  "n_semesters": 100,
+  "mean": 52.21,
+  "sd": 5.075779285344799,
+  "min": 37,
+  "max": 64,
+  "per_student_by_git_author": {
+   "mean": 13.0525,
+   "sd": 2.771090237209336,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.0525,
+   "sd": 2.771090237209336,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_baseline_mixcal3": {
+  "n_semesters": 100,
+  "mean": 53.0,
+  "sd": 5.708402454790534,
+  "min": 37,
+  "max": 70,
+  "per_student_by_git_author": {
+   "mean": 13.25,
+   "sd": 2.7706843431403927,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.25,
+   "sd": 2.7706843431403927,
+   "q05": 9.0,
+   "q25": 11.0,
+   "q50": 13.0,
+   "q75": 15.0,
+   "q95": 18.0,
+   "share_zero": 0.0
+  }
+ },
+ "v2_freerider_mix95": {
+  "n_semesters": 50,
+  "mean": 52.38,
+  "sd": 6.033545679729935,
+  "min": 38,
+  "max": 67,
+  "per_student_by_git_author": {
+   "mean": 13.095,
+   "sd": 7.691016426217129,
+   "q05": 0.0,
+   "q25": 6.75,
+   "q50": 16.0,
+   "q75": 19.0,
+   "q95": 22.0,
+   "share_zero": 0.1
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.095,
+   "sd": 7.691016426217129,
+   "q05": 0.0,
+   "q25": 6.75,
+   "q50": 16.0,
+   "q75": 19.0,
+   "q95": 22.0,
+   "share_zero": 0.1
+  }
+ },
+ "v2_freerider_mix70": {
+  "n_semesters": 50,
+  "mean": 51.68,
+  "sd": 6.244801920029823,
+  "min": 38,
+  "max": 64,
+  "per_student_by_git_author": {
+   "mean": 12.92,
+   "sd": 7.813375981040816,
+   "q05": 0.0,
+   "q25": 8.0,
+   "q50": 15.0,
+   "q75": 18.25,
+   "q95": 23.049999999999983,
+   "share_zero": 0.11
+  },
+  "per_student_by_committing_person": {
+   "mean": 12.92,
+   "sd": 7.813375981040816,
+   "q05": 0.0,
+   "q25": 8.0,
+   "q50": 15.0,
+   "q75": 18.25,
+   "q95": 23.049999999999983,
+   "share_zero": 0.11
+  }
+ },
+ "v2_freerider_mix55": {
+  "n_semesters": 50,
+  "mean": 51.92,
+  "sd": 6.381862053139829,
+  "min": 38,
+  "max": 66,
+  "per_student_by_git_author": {
+   "mean": 12.98,
+   "sd": 7.824687127496926,
+   "q05": 0.0,
+   "q25": 8.0,
+   "q50": 15.5,
+   "q75": 19.0,
+   "q95": 23.0,
+   "share_zero": 0.125
+  },
+  "per_student_by_committing_person": {
+   "mean": 12.98,
+   "sd": 7.824687127496926,
+   "q05": 0.0,
+   "q25": 8.0,
+   "q50": 15.5,
+   "q75": 19.0,
+   "q95": 23.0,
+   "share_zero": 0.125
+  }
+ },
+ "v2_freerider_mixcal": {
+  "n_semesters": 50,
+  "mean": 53.5,
+  "sd": 5.8318268219857705,
+  "min": 40,
+  "max": 67,
+  "per_student_by_git_author": {
+   "mean": 13.375,
+   "sd": 7.97132896242124,
+   "q05": 0.0,
+   "q25": 7.5,
+   "q50": 16.0,
+   "q75": 20.0,
+   "q95": 23.0,
+   "share_zero": 0.11
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.375,
+   "sd": 7.97132896242124,
+   "q05": 0.0,
+   "q25": 7.5,
+   "q50": 16.0,
+   "q75": 20.0,
+   "q95": 23.0,
+   "share_zero": 0.11
+  }
+ },
+ "v2_freerider_mixcal3": {
+  "n_semesters": 50,
+  "mean": 52.9,
+  "sd": 6.158617655657106,
+  "min": 39,
+  "max": 63,
+  "per_student_by_git_author": {
+   "mean": 13.225,
+   "sd": 8.050991698957553,
+   "q05": 0.0,
+   "q25": 7.25,
+   "q50": 16.0,
+   "q75": 19.0,
+   "q95": 23.0,
+   "share_zero": 0.135
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.225,
+   "sd": 8.050991698957553,
+   "q05": 0.0,
+   "q25": 7.25,
+   "q50": 16.0,
+   "q75": 19.0,
+   "q95": 23.0,
+   "share_zero": 0.135
+  }
+ },
+ "v2_new_cells_pooled": {
+  "n_semesters": 1450,
+  "mean": 55.21793103448276,
+  "sd": 7.23685518793305,
+  "min": 37,
+  "max": 77,
+  "per_student_by_git_author": {
+   "mean": 13.80448275862069,
+   "sd": 4.816234749932313,
+   "q05": 6.0,
+   "q25": 11.0,
+   "q50": 14.0,
+   "q75": 17.0,
+   "q95": 21.0,
+   "share_zero": 0.02
+  },
+  "per_student_by_committing_person": {
+   "mean": 13.80448275862069,
+   "sd": 5.033810216127984,
+   "q05": 3.0,
+   "q25": 11.0,
+   "q50": 14.0,
+   "q75": 17.0,
+   "q95": 22.0,
+   "share_zero": 0.020517241379310346
+  }
+ }
+}

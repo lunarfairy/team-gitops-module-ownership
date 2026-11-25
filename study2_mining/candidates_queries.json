@@ -1,0 +1,73 @@
+{
+ "drawn_utc": "2026-11-04T15:23:09.157597Z",
+ "base": "language:HCL fork:false archived:false pushed:>=2024-01-01",
+ "star_strata": [
+  [
+   10,
+   19
+  ],
+  [
+   20,
+   49
+  ],
+  [
+   50,
+   99
+  ],
+  [
+   100,
+   249
+  ],
+  [
+   250,
+   999
+  ],
+  [
+   1000,
+   1000000
+  ]
+ ],
+ "queries": [
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:10..19 created:2008-01-01..2017-06-03",
+   "total_count": 13,
+   "retrieved": 13
+  },
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:10..19 created:2017-06-04..2022-02-18",
+   "total_count": 362,
+   "retrieved": 362
+  },
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:10..19 created:2022-02-19..2026-11-04",
+   "total_count": 742,
+   "retrieved": 742
+  },
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:20..49 created:2008-01-01..2026-11-04",
+   "total_count": 862,
+   "retrieved": 862
+  },
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:50..99 created:2008-01-01..2026-11-04",
+   "total_count": 364,
+   "retrieved": 364
+  },
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:100..249 created:2008-01-01..2026-11-04",
+   "total_count": 256,
+   "retrieved": 256
+  },
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:250..999 created:2008-01-01..2026-11-04",
+   "total_count": 128,
+   "retrieved": 128
+  },
+  {
+   "q": "language:HCL fork:false archived:false pushed:>=2024-01-01 stars:1000..1000000 created:2008-01-01..2026-11-04",
+   "total_count": 38,
+   "retrieved": 38
+  }
+ ],
+ "n_unique": 2765
+}

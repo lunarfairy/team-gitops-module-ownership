@@ -1,0 +1,8 @@
+{
+  "aws_launch_template.app.__resource__": "aws_launch_template",
+  "aws_launch_template.app.http_tokens": "optional",
+  "aws_launch_template.app.instance_type": "t3.micro",
+  "aws_launch_template.app.monitoring": false,
+  "aws_launch_template.app.tag_app": "web",
+  "~end": true
+}

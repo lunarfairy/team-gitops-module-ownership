@@ -1,0 +1,18 @@
+{
+ "candidates_search": 2765,
+ "excluded_size_gt_1GB": 2,
+ "clone_fail_path_length": 14,
+ "clone_fail_other": 0,
+ "history_extracted": 2749,
+ "fail_lt50_nonmerge_human": 1297,
+ "fail_lt3_humans_given_ge50": 447,
+ "pass_history_filters": 1005,
+ "stage2_cloned": 1005,
+ "fail_lt2_module_dirs": 336,
+ "fail_no_module_commits": 0,
+ "included_total": 669,
+ "included_integrated": 252,
+ "included_collection_registry": 241,
+ "included_collection_sample": 110,
+ "included_collection_uncomposed": 66
+}

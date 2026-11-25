@@ -1,0 +1,9 @@
+# Owner, designated partner owner and course staff per module path.
+# GitHub requires approval from ANY ONE listed owner (author excluded); the stricter course
+# rule (the module owner when a non-owner edits it) is enforced by tools/check_reviews.py,
+# a required status check in the strict regime.
+* @course-staff
+/modules/network/ @student-network @student-compute @course-staff
+/modules/compute/ @student-compute @student-network @course-staff
+/modules/data/ @student-data @student-identity @course-staff
+/modules/identity/ @student-identity @student-data @course-staff

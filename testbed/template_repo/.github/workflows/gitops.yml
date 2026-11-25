@@ -1,0 +1,84 @@
+# Team GitOps pipeline (reference course repository).
+# Realism notes (sources checked 2026-11-04, see gitops_testbed/SOURCES.md):
+#  * aws-actions/configure-aws-credentials: role-session-name defaults to "GitHubActions";
+#    the action does not add session tags when it assumes a role with OIDC (web identity),
+#    and GitHub "does not natively support AWS session tags".  The role session name is
+#    therefore the only per-run identity channel that reaches CloudTrail besides the OIDC
+#    `sub` claim (repo/ref/environment, not the person).
+#  * github.actor is "the username of the user that triggered the initial workflow run".
+#    For the push-to-main run created by merging a PR this is the person who merged (or a
+#    bot such as github-merge-queue[bot]), NOT the PR author.
+#  * Workflow expressions have no substring function, so the short SHA and the sanitised
+#    actor are computed in a shell step.  STS RoleSessionName must match [\w+=,.@-]{2,64}.
+name: gitops
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 6 * * 1"          # weekly drift check (the testbed runs it every 4 weeks)
+  workflow_dispatch: {}
+
+permissions:
+  id-token: write                # required to request the GitHub OIDC token
+  contents: read
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false      # applies are serialised, never cancelled
+
+jobs:
+  plan:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: ident
+        shell: bash
+        run: |
+          actor=$(printf '%s' "$GITHUB_ACTOR" | tr -c 'A-Za-z0-9_+=,.@-' '_')
+          echo "session=$(printf 'gha-%s-%s' "$actor" "${GITHUB_SHA::7}" | cut -c1-64)" >> "$GITHUB_OUTPUT"
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.PLAN_ROLE_ARN }}     # read-only; trust sub: repo:ORG/REPO:pull_request
+          role-session-name: ${{ steps.ident.outputs.session }}
+          aws-region: us-east-1
+      - run: python tools/deploy.py plan
+
+  apply:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production        # trust sub: repo:ORG/REPO:environment:production
+    steps:
+      - uses: actions/checkout@v4
+      - id: ident
+        shell: bash
+        run: |
+          actor=$(printf '%s' "$GITHUB_ACTOR" | tr -c 'A-Za-z0-9_+=,.@-' '_')
+          echo "session=$(printf 'gha-%s-%s' "$actor" "${GITHUB_SHA::7}" | cut -c1-64)" >> "$GITHUB_OUTPUT"
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.APPLY_ROLE_ARN }}
+          role-session-name: ${{ steps.ident.outputs.session }}   # C1 variant: omitted -> "GitHubActions"
+          aws-region: us-east-1
+      - run: python tools/deploy.py apply --sha "$GITHUB_SHA"
+
+  drift:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: ident
+        shell: bash
+        run: |
+          actor=$(printf '%s' "$GITHUB_ACTOR" | tr -c 'A-Za-z0-9_+=,.@-' '_')
+          echo "session=$(printf 'gha-%s-%s' "$actor" "${GITHUB_SHA::7}" | cut -c1-64)" >> "$GITHUB_OUTPUT"
+      - uses: aws-actions/configure-aws-credentials@v6
+        with:
+          role-to-assume: ${{ vars.PLAN_ROLE_ARN }}
+          role-session-name: ${{ steps.ident.outputs.session }}
+          aws-region: us-east-1
+      - run: python tools/deploy.py drift --report drift-report.json
+      - uses: actions/upload-artifact@v4
+        with: {name: drift-report, path: drift-report.json}

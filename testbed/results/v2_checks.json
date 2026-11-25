@@ -1,0 +1,187 @@
+{
+ "v2_jobs": 2850,
+ "v2_errors": 0,
+ "rerun_config_comparisons_identical": 11200,
+ "rerun_config_comparisons_different": 0,
+ "first_differences": [],
+ "rerun_jobs_with_changed_review_layer": 980,
+ "rerun_jobs_compared": 1400,
+ "cells": {
+  "baseline": {
+   "n_semesters": 200,
+   "source": "v2"
+  },
+  "baseline+forge_pr05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+forge_pr20": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+forge_push05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+forge_push20": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+mergequeue": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+none": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+rerun10_overlap": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+rerun15_fail05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+trail_delay15": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline+trail_drop05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline_mix55": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline_mix70": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline_mix95": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline_mixcal": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "baseline_mixcal3": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "coauthor": {
+   "n_semesters": 200,
+   "source": "v2"
+  },
+  "combo_fr_ghostg1_squash": {
+   "n_semesters": 200,
+   "source": "v2"
+  },
+  "combo_mix": {
+   "n_semesters": 200,
+   "source": "v2"
+  },
+  "combo_mix+forge_pr05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+forge_pr20": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+forge_push05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+forge_push20": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+mergequeue": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+none": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+rerun10_overlap": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+rerun15_fail05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+trail_delay15": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "combo_mix+trail_drop05": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "freerider": {
+   "n_semesters": 200,
+   "source": "v2"
+  },
+  "freerider_mix55": {
+   "n_semesters": 50,
+   "source": "v2"
+  },
+  "freerider_mix70": {
+   "n_semesters": 50,
+   "source": "v2"
+  },
+  "freerider_mix95": {
+   "n_semesters": 50,
+   "source": "v2"
+  },
+  "freerider_mixcal": {
+   "n_semesters": 50,
+   "source": "v2"
+  },
+  "freerider_mixcal3": {
+   "n_semesters": 50,
+   "source": "v2"
+  },
+  "ghost": {
+   "n_semesters": 200,
+   "source": "v2"
+  },
+  "ghost_g1share25": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "ghost_g1share75": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "hotfix": {
+   "n_semesters": 200,
+   "source": "v2"
+  },
+  "pairpush": {
+   "n_semesters": 100,
+   "source": "v2"
+  },
+  "rebase": {
+   "n_semesters": 200,
+   "source": "v1"
+  },
+  "rubberstamp": {
+   "n_semesters": 200,
+   "source": "v1"
+  },
+  "spoof": {
+   "n_semesters": 200,
+   "source": "v1"
+  },
+  "squash": {
+   "n_semesters": 200,
+   "source": "v1"
+  }
+ }
+}
